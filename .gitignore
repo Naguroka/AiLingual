@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Rust
+target/
+Cargo.lock
+
+# AI Models (download separately)
+models/
+*.pt
+*.bin
+
+# Build and temp files
+build_output.txt
+temp/
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

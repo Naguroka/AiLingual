@@ -1,0 +1,20 @@
+# Core dependencies
+torch
+torchaudio
+
+# Web server
+fastapi
+uvicorn[standard]
+
+# Audio processing
+soundfile
+numpy
+
+# Speech-to-text
+openai-whisper
+faster-whisper
+
+# Text-to-speech - Kokoro-ONNX (high quality) with Edge TTS fallback
+kokoro-onnx
+edge-tts
+pyttsx3

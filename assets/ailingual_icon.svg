@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="50%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#ec4899"/>
+    </linearGradient>
+    <linearGradient id="bubbleGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#f0f0ff"/>
+    </linearGradient>
+    <linearGradient id="bubbleGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fef3f8"/>
+      <stop offset="100%" style="stop-color:#ffffff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  
+  <!-- Background rounded square -->
+  <rect x="16" y="16" width="480" height="480" rx="96" ry="96" fill="url(#bgGrad)"/>
+  
+  <!-- Decorative circuit lines suggesting AI -->
+  <g stroke="#ffffff" stroke-width="2" stroke-opacity="0.15" fill="none">
+    <path d="M80 200 L80 120 L160 120"/>
+    <path d="M432 312 L432 392 L352 392"/>
+    <circle cx="80" cy="200" r="6" fill="#ffffff" fill-opacity="0.2"/>
+    <circle cx="160" cy="120" r="6" fill="#ffffff" fill-opacity="0.2"/>
+    <circle cx="432" cy="312" r="6" fill="#ffffff" fill-opacity="0.2"/>
+    <circle cx="352" cy="392" r="6" fill="#ffffff" fill-opacity="0.2"/>
+  </g>
+  
+  <!-- Left speech bubble (English) -->
+  <g filter="url(#shadow)">
+    <path d="M85 160 
+             Q85 130, 115 130 
+             L255 130 
+             Q285 130, 285 160 
+             L285 240 
+             Q285 270, 255 270 
+             L145 270 
+             L115 300 
+             L125 270 
+             L115 270 
+             Q85 270, 85 240 
+             Z" 
+          fill="url(#bubbleGrad1)"/>
+  </g>
+  
+  <!-- "Aa" English text -->
+  <text x="145" y="218" font-family="Arial, sans-serif" font-size="68" font-weight="bold" fill="#6366f1">Aa</text>
+  
+  <!-- Right speech bubble (Japanese) -->
+  <g filter="url(#shadow)">
+    <path d="M227 242 
+             Q227 212, 257 212 
+             L397 212 
+             Q427 212, 427 242 
+             L427 322 
+             Q427 352, 397 352 
+             L387 352 
+             L397 382 
+             L357 352 
+             L257 352 
+             Q227 352, 227 322 
+             Z" 
+          fill="url(#bubbleGrad2)"/>
+  </g>
+  
+  <!-- あ Japanese hiragana -->
+  <text x="282" y="312" font-family="Noto Sans CJK JP, Noto Sans JP, sans-serif" font-size="76" font-weight="bold" fill="#ec4899">あ</text>
+  
+  <!-- AI chip icon at bottom -->
+  <g transform="translate(256, 400)">
+    <circle cx="0" cy="0" r="36" fill="#ffffff" fill-opacity="0.95" filter="url(#shadow)"/>
+    <rect x="-16" y="-16" width="32" height="32" rx="4" fill="none" stroke="url(#bgGrad)" stroke-width="3"/>
+    <circle cx="0" cy="0" r="6" fill="url(#bgGrad)"/>
+    <line x1="-16" y1="0" x2="-24" y2="0" stroke="url(#bgGrad)" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="16" y1="0" x2="24" y2="0" stroke="url(#bgGrad)" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="0" y1="-16" x2="0" y2="-24" stroke="url(#bgGrad)" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="0" y1="16" x2="0" y2="24" stroke="url(#bgGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Sound wave arcs -->
+  <g stroke="#ffffff" stroke-width="3" stroke-opacity="0.3" fill="none" stroke-linecap="round">
+    <path d="M60 200 Q40 256, 60 312"/>
+    <path d="M452 200 Q472 256, 452 312"/>
+  </g>
+</svg>
